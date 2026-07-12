@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful QR Code Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+
+    <div class="container">
+
+        <h1>QR Code Generator</h1>
+
+        <p>Create beautiful QR Codes for URLs or Text.</p>
+
+        <input
+        type="text"
+        id="qrText"
+        placeholder="Enter Website or Text">
+
+        <button onclick="generateQR()">
+            Generate QR Code
+        </button>
+
+        <div class="imgBox">
+            <img id="qrImage" src="">
+        </div>
+
+        <a id="downloadBtn" download="QRCode.png">
+            <button class="download">
+                Download QR Code
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
